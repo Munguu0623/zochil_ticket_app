@@ -1,6 +1,6 @@
 # Zochil Inspector
 
-Тасалбар шалгах мобайл апп — Flutter фронтэнд, Hono/PostgreSQL бэкэнд.
+Тасалбар шалгах мобайл апп — Flutter фронтэнд, Hono/PostgreSQL backend.
 
 ---
 

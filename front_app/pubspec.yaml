@@ -1,0 +1,32 @@
+name: front_app
+description: "Zochil Inspector — ticket verification app."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  go_router: ^14.6.2
+  drift: ^2.23.1
+  drift_flutter: ^0.2.4
+  flutter_secure_storage: ^9.2.4
+  mobile_scanner: ^7.1.3
+  connectivity_plus: ^7.0.0
+  http: ^1.2.2
+  path_provider: ^2.1.5
+  permission_handler: ^11.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  drift_dev: ^2.23.1
+  build_runner: ^2.4.15
+
+flutter:
+  uses-material-design: true
